@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+
+# Artefactos de compilación
+dist/
+
+# Base de datos SQLite (local)
+snap.db
+snap.db-shm
+snap.db-wal
+
+# Configuración local de Claude Code
+.claude/settings.local.json
+
+# Sistema
+.DS_Store
